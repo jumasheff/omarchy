@@ -217,6 +217,15 @@
   "appearance.windows.one-window-ratio-off": {
     "label": "Жалгыз терезенин катышын өчүрүү"
   },
+  "appearance.voice-effect": {
+    "label": "Үн эффекти"
+  },
+  "appearance.voice-effect.ribbons": {
+    "label": "Гармониялык тасмалар"
+  },
+  "appearance.voice-effect.halo": {
+    "label": "Тутулуу шакеги"
+  },
   "appearance.branding": {
     "label": "Өзгөчө белгилер"
   },
@@ -557,6 +566,16 @@
   "setup.default.dictation.voxtype": {
     "label": "Voxtype"
   },
+  "setup.default.voice": {
+    "label": "Үн",
+    "title": "Демейки үн"
+  },
+  "setup.default.voice.woman": {
+    "label": "Аял"
+  },
+  "setup.default.voice.man": {
+    "label": "Эркек"
+  },
   "setup.default.terminal": {
     "label": "Терминал",
     "title": "Демейки терминал"
@@ -632,13 +651,39 @@
     "label": "Манжа изи"
   },
   "setup.security.fido2": {
-    "label": "Fido2"
+    "label": "Коопсуздук ачкычы",
+    "description": "sudo жана администратор суроолору үчүн YubiKey же башка FIDO2 ачкычын колдонуу"
   },
-  "setup.security.sshd": {
-    "label": "SSHD"
+  "setup.security.ssh": {
+    "label": "SSH"
   },
-  "setup.security.ssh-agent": {
-    "label": "SSH агенти"
+  "setup.security.ssh.publish": {
+    "label": "SSH ачкычын GitHub'ка жарыялоо",
+    "description": "Бул компьютердин SSH ачкычын түзүп, аны GitHub'ка кошуу"
+  },
+  "setup.security.ssh.revoke": {
+    "label": "GitHub'тагы SSH ачкычын жокко чыгаруу",
+    "description": "Бул же жоголгон компьютердин SSH ачкычын GitHub'тан өчүрүү"
+  },
+  "setup.security.ssh.sync": {
+    "label": "SSH ачкычтарын GitHub'тан шайкештирүү",
+    "description": "GitHub'тагы SSH ачкычтарына бул жерге кирүүгө уруксат берип, ал жактан алынып салынгандарын өчүрүү"
+  },
+  "setup.security.ssh.sshd": {
+    "label": "SSH аркылуу кирүүгө уруксат берүү",
+    "description": "Башка компьютерлерге уруксат берилген ачкыч менен SSH аркылуу бул компьютерге кирүүгө мүмкүндүк берүү"
+  },
+  "setup.security.ssh.stop-logins": {
+    "label": "SSH аркылуу кирүүнү токтотуу",
+    "description": "SSH серверин өчүрүп, анын портун жабуу"
+  },
+  "setup.security.ssh.switch": {
+    "label": "SSH'ты TPM'ге которуу",
+    "description": "gcr'дин SSH агентин бул компьютердин ачкычын сактаган TPM агенти менен алмаштыруу"
+  },
+  "setup.security.ssh.gcr-off": {
+    "label": "gcr SSH агентин өчүрүү",
+    "description": "SSH өзүңүз жөндөгөн агентти колдонушу үчүн gcr'дин SSH агентин токтотуу"
   },
   "setup.security.sudoless-docker": {
     "label": "sudo талап кылбаган Docker"
@@ -986,10 +1031,7 @@
     "label": "Манжа изи"
   },
   "remove.security.fido2": {
-    "label": "Fido2"
-  },
-  "remove.security.sshd": {
-    "label": "SSHD"
+    "label": "Коопсуздук ачкычы"
   },
   "remove.security.sudoless-docker": {
     "label": "sudo талап кылбаган Docker"
@@ -1026,9 +1068,6 @@
   },
   "remove.service.microsoft": {
     "label": "Microsoft"
-  },
-  "remove.service.ssh-agent": {
-    "label": "SSH агенти"
   },
   "remove.dictation.hex": {
     "label": "Hex"
