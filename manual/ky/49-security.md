@@ -107,7 +107,7 @@ Secure Boot компьютериңизге жүктөгүч (Omarchy'ни ишк
 
 Ал көпчүлүк Intel жана AMD PC'лерде, ошондой эле TPM 2.0, ARM SMMU жана кол тамга коюлган ARM64 өзөгү (`linux-omarchy-efi-signed`, мисалы колдоого алынган Snapdragon ноутбуктары) бар UEFI ARM64 машиналарында иштейт. Ал Mac'тарда, Raspberry Pi'де, Steam Deck'те, HP ZBook Ultra G3a 16'да жана TPM 2.0 же UEFI Secure Boot ачкычтарын башкаруусу жок ARM машиналарында жеткиликсиз. ZBook'ка Secure Boot менен кагылышкан уйку режими үчүн айланып өтүү жолу керек.
 
-Аны жөндөөнүн эң оңой жолу — Omarchy менюсундагы (`Super + Space`) _Жөндөө > Коопсуздук > Secure Boot_, ал сизди төмөндөгүлөрдүн баары аркылуу жетелейт жана ар бир кайра жүктөөдөн кийин кайра ачылат. Эгер ал меню пункту жок болсо, бул орнотууда Secure Boot жеткиликсиз. Төмөндөгү кадамдар ошол эле нерсенин кол менен жасалышы.
+Аны жөндөөнүн эң оңой жолу — Omarchy менюсундагы (`Super + Space`) _Жөндөө > Коопсуздук > Secure Boot_, ал сизди жөндөө аркылуу жетелейт жана ар бир кайра жүктөөдөн кийин кайра ачылат. Эгер ал меню пункту жок болсо, бул орнотууда Secure Boot жеткиликсиз. Төмөндөгү кадамдар ошол эле нерсенин кол менен жасалышы. MSI платаларында [Secure Boot'ту күйгүзүү](#turn-on-secure-boot) бөлүмүнүн 4-кадамындагы микропрограмма пресетин да текшериңиз.
 
 Бир нече кадам UEFI жөндөөлөрүңүздө, мурда BIOS деп аталган микропрограмманын жөндөө экранында аткарылат. `systemctl reboot --firmware-setup` түз эле ага кайра жүктөйт.
 
@@ -149,6 +149,8 @@ Secure Boot компьютериңизге жүктөгүч (Omarchy'ни ишк
 
 4. Көпчүлүк компьютерлер мындан кийин Secure Boot'ту өздөрү күйгүзүшөт. Эгер сиздики күйгүзбөсө, аны UEFI жөндөөлөрүңүздөн күйгүзүңүз. ASUS платаларында **OS Type** параметрин да **Windows UEFI Mode** кылыңыз.
 
+   MSI платаларында, эгер UEFI жөндөөлөрүңүздө **Secure Boot Preset** параметри болсо, Secure Boot өзү күйгөн болсо да, анын **Maximum Security** болуп коюлганын текшериңиз. Эгер BitLocker'ди убактылуу токтотсоңуз, муну аны кайра күйгүзүүдөн мурун жасаңыз. **Hardware/OS Compatibility** пресети кол тамга текшерүүсүнөн өтпөгөн жүктөө компоненттерине уруксат бериши мүмкүн.
+
 5. Анын иштеп жатканын текшериңиз. Ар бир сапта `PASS` деп жазылышы керек:
 
    ```bash
@@ -163,7 +165,7 @@ Secure Boot компьютериңизге жүктөгүч (Omarchy'ни ишк
 
 | Бренд | Кайдан табуу керек |
 |---|---|
-| **Dell / Alienware** | _Boot Configuration > Secure Boot > Expert Key Management_: **Custom Mode**'ду күйгүзүп, андан кийин **Delete All Keys** тандаңыз. Custom Mode күйүк бойдон калсын. Эгер андан кийин видеокартасы бар стационардык компьютерде ишке кирүүдө экран кара бойдон калса, мониторду анын ордуна энелик платага сайыңыз. |
+| **Dell / Alienware** | _Boot Configuration > Secure Boot > Expert Key Management_: **Custom Mode**'ду күйгүзүп, андан кийин **Delete All Keys** тандаңыз. Custom Mode күйүк бойдон калсын. InsydeH2O _Security_ менюсу бар моделдерде (мисалы, XPS 13 DX13260) **Secure Boot** параметрин **Enabled**, **Select Secure Mode** параметрин **Audit Mode** кылып, андан кийин _Expert Key Management_ ичинде **Custom Mode**'ду күйгүзүп, **Delete all Keys** параметрин **YES** кылыңыз; кайра жүктөгөндө көрсөтүлгөн ырастоо кодун кабыл алыңыз. [Көйгөйлөрдү чечүү](#troubleshooting) караңыз. Эгер андан кийин видеокартасы бар стационардык компьютерде ишке кирүүдө экран кара бойдон калса, мониторду анын ордуна энелик платага сайыңыз. |
 | **Lenovo / ThinkPad** | _Security > Secure Boot_: **Clear All Secure Boot Keys**. Айрым моделдерде **Reset to Setup Mode** алардын баарын тазалабайт. |
 | **ASUS** | _Boot > Secure Boot_: **Secure Boot Mode** параметрин **Custom** кылып, андан кийин _Key Management > Clear Secure Boot Keys_ тандаңыз. |
 | **MSI** | _Settings > Security > Secure Boot_: **Secure Boot Mode** параметрин **Custom** кылып, **Provision Factory Default Keys**'ти өчүрүп, андан кийин _Key Management > Delete All Secure Boot Variables_ тандаңыз. |
@@ -209,6 +211,7 @@ manage-bde -protectors -enable C:
 | IOMMU жеткиликсиз | UEFI жөндөөлөрүңүздө **Intel VT-d** же **AMD-Vi** күйгүзүңүз. |
 | `iommu.passthrough=0 missing or overridden` | `sudo omarchy boot rebuild` иштетип, кайра жүктөңүз. |
 | Каттоо учурунда `immutable` ачкыч катасы | Микропрограммаңыз бир гана ачкычты тазалаган болушу мүмкүн. Жаңы ачкычтар менен жөндөп жатсаңыз, **бардык** Secure Boot ачкычтарын тазалаган параметрди колдонуңуз. |
+| Жөндөө ачкычтарды тазалоону кайра-кайра сурайт, же UEFI **Audit Mode** гана сунуштайт | Мындай Dell микропрограммаларында бардык Secure Boot ачкычтарын тазалап, UEFI'де **Audit Mode** тандаңыз. XPS 13 DX13260 InsydeH2O микропрограммасында (_Security_ өтмөгү) **Secure Boot** параметрин **Enabled**, **Select Secure Mode** параметрин **Audit Mode** кылып, андан кийин _Expert Key Management_ ичинде **Custom Mode** параметрин **Enabled**, **Delete all Keys** параметрин **YES** кылыңыз жана кайра жүктөгөндө көрсөтүлгөн ырастоо кодун кабыл алыңыз. Микропрограмма Audit Mode режиминде турганда Secure Boot талаптары колдонулбайт. Omarchy'ни жүктөп, _Жөндөө > Коопсуздук > Secure Boot_ ачыңыз. Сунушталса, **Re-enroll Secure Boot keys** тандап, андан кийин **Enable Secure Boot now?** суроосун ырастап, жөндөө жардамчысынын кайра жүктөө боюнча нускамаларын аткарыңыз. |
 | Кайра жүктөгөндөн кийин `SecureBoot=0` | UEFI жөндөөлөрүңүздө **Secure Boot**'ту күйгүзүңүз. ASUS платаларында **OS Type** параметрин да **Windows UEFI Mode** кылыңыз. |
 | `extra signature` катасы | Башка курал, мисалы `sbctl sign`, Omarchy'нин жүктөө файлдарына кайра кол тамга койгон. `sudo omarchy boot secure status` иштетип, `sbctl tracking` сабында тизмеленген ар бир жол үчүн `sudo sbctl remove-file <path>` колдонуңуз. Эгер ката өзөктү атаса, аны `sudo pacman -S linux-omarchy` менен кайра орнотуңуз. Эгер жүктөгүчтү атаса, `sudo pacman -S systemd-boot-omarchy-signed` иштетиңиз. Андан кийин `sudo omarchy boot rebuild` иштетиңиз. Omarchy'нин файлдарына `sbctl sign` колдонбоңуз. |
 | Заводдук абалга кайтаруу же снапшотту калыбына келтирүү иштебей жатат | Адегенде [Secure Boot'ту өчүрүңүз](#turn-off-secure-boot). |

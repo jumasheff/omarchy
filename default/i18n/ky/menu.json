@@ -570,11 +570,17 @@
     "label": "Үн",
     "title": "Демейки үн"
   },
+  "setup.default.voice-brain": {
+    "label": "Үн мээси"
+  },
   "setup.default.voice.woman": {
     "label": "Аял"
   },
   "setup.default.voice.man": {
     "label": "Эркек"
+  },
+  "setup.default.voice.install": {
+    "label": "Үн орнотуу"
   },
   "setup.default.terminal": {
     "label": "Терминал",
@@ -780,6 +786,9 @@
   },
   "install.windows": {
     "label": "Windows"
+  },
+  "install.phone": {
+    "label": "Телефон"
   },
   "install.aur": {
     "label": "AUR"
@@ -1023,6 +1032,9 @@
   "remove.windows": {
     "label": "Windows"
   },
+  "remove.phone": {
+    "label": "Телефон"
+  },
   "remove.preinstalls": {
     "label": "Алдын ала орнотулгандар"
   },
@@ -1210,8 +1222,7 @@
     "title": "Кайра иштетүү"
   },
   "update.hardware": {
-    "label": "Жабдуулар",
-    "title": "Кайра иштетүү"
+    "label": "Жабдуулар"
   },
   "update.firmware": {
     "label": "Микропрограмма"
@@ -1266,6 +1277,10 @@
   },
   "update.hardware.trackpad": {
     "label": "Сенсордук такта"
+  },
+  "update.hardware.ram-tuning": {
+    "label": "RAM жөндөө",
+    "description": "zram, эс тутумду бошотуу жана GPU эс тутумун орнотулган RAM көлөмүнө жараша кайра жөндөө"
   },
   "install.cli": {
     "label": "CLI"

@@ -167,6 +167,7 @@
   "Tmux": "Tmux",
   "Tmux keybindings": "Tmux баскыч айкалыштары",
   "Toggle Quake console": "Quake консолун ачуу/жабуу",
+  "Toggle agent workspace": "Агенттин иш мейкиндигин көрсөтүү/жашыруу",
   "Toggle dictation": "Үндөн текст жазууну күйгүзүү/өчүрүү",
   "Toggle full screen desktop": "Иш тактасын толук экранга которуу",
   "Toggle laptop display": "Ноутбуктун экранын күйгүзүү/өчүрүү",
