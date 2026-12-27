@@ -79,41 +79,138 @@
   "appearance.theme": {
     "label": "Тема"
   },
+  "appearance.theme.choose": {
+    "label": "Тандоо"
+  },
+  "appearance.theme.install": {
+    "label": "Орнотуу"
+  },
+  "appearance.theme.update": {
+    "label": "Жаңыртуу"
+  },
+  "appearance.theme.remove": {
+    "label": "Алып салуу"
+  },
   "appearance.background": {
     "label": "Фон"
+  },
+  "appearance.background.choose": {
+    "label": "Тандоо"
+  },
+  "appearance.background.install": {
+    "label": "Орнотуу"
+  },
+  "appearance.background.loops": {
+    "label": "Циклдер",
+    "title": "Фондун циклдери"
+  },
+  "appearance.background.loops.on": {
+    "label": "Күйүк"
+  },
+  "appearance.background.loops.off": {
+    "label": "Өчүк"
+  },
+  "appearance.background.loops.auto": {
+    "label": "Авто"
+  },
+  "appearance.background.intros": {
+    "label": "Баштапкы таасирлер",
+    "title": "Фондун баштапкы таасирлери"
+  },
+  "appearance.background.intros.on": {
+    "label": "Күйүк"
+  },
+  "appearance.background.intros.off": {
+    "label": "Өчүк"
   },
   "appearance.font": {
     "label": "Арип"
   },
+  "appearance.font.install": {
+    "label": "Орнотуу",
+    "title": "Арип орнотуу"
+  },
+  "appearance.cursors": {
+    "label": "Курсорлор"
+  },
   "appearance.icons": {
     "label": "Белгилер"
+  },
+  "appearance.cursors.choose": {
+    "label": "Тандоо"
+  },
+  "appearance.cursors.install": {
+    "label": "Орнотуу"
+  },
+  "appearance.cursors.remove": {
+    "label": "Алып салуу"
+  },
+  "appearance.icons.choose": {
+    "label": "Тандоо"
+  },
+  "appearance.icons.install": {
+    "label": "Орнотуу"
+  },
+  "appearance.icons.update": {
+    "label": "Жаңыртуу"
+  },
+  "appearance.icons.remove": {
+    "label": "Алып салуу"
+  },
+  "appearance.screensaver": {
+    "label": "Экран сактагыч"
+  },
+  "appearance.screensaver.install": {
+    "label": "Орнотуу"
+  },
+  "appearance.screensaver.update": {
+    "label": "Жаңыртуу"
+  },
+  "appearance.screensaver.remove": {
+    "label": "Алып салуу"
+  },
+  "appearance.sounds": {
+    "label": "Үндөр"
+  },
+  "appearance.sounds.startup": {
+    "label": "Күйгүзүлгөндө",
+    "title": "Күйгүзүлгөндөгү үн"
+  },
+  "appearance.sounds.startup.on": {
+    "label": "Күйүк"
+  },
+  "appearance.sounds.startup.off": {
+    "label": "Өчүк"
   },
   "appearance.top-bar": {
     "label": "Меню панели"
   },
   "appearance.top-bar.hide": {
-    "label": "Панелди жашыруу"
+    "label": "Жашыруу"
   },
   "appearance.top-bar.show": {
-    "label": "Панелди көрсөтүү"
+    "label": "Көрсөтүү"
   },
   "appearance.top-bar.position": {
-    "label": "Панелди жайгаштыруу"
+    "label": "Жайгашуусу",
+    "title": "Панелдин жайгашуусу"
   },
   "appearance.top-bar.background": {
-    "label": "Панелдин фону"
+    "label": "Фон",
+    "title": "Панелдин фону"
   },
   "appearance.top-bar.background.opaque": {
-    "label": "Тунук эмес панель"
+    "label": "Тунук эмес"
   },
   "appearance.top-bar.background.glassy": {
-    "label": "Айнектей панель"
+    "label": "Айнектей"
   },
   "appearance.top-bar.background.clear": {
-    "label": "Тунук панель"
+    "label": "Тунук"
   },
   "appearance.top-bar.indicators": {
-    "label": "Панелдин көрсөткүчтөрү"
+    "label": "Көрсөткүчтөр",
+    "title": "Панелдин көрсөткүчтөрү"
   },
   "appearance.top-bar.indicators.battery-percentage-on": {
     "label": "Батареянын % көрсөтүү"
@@ -167,49 +264,51 @@
     "label": "14 30"
   },
   "appearance.top-bar.position.top": {
-    "label": "Жогорку панель"
+    "label": "Жогоруда"
   },
   "appearance.top-bar.position.bottom": {
-    "label": "Төмөнкү панель"
+    "label": "Ылдыйда"
   },
   "appearance.top-bar.position.left": {
-    "label": "Сол панель"
+    "label": "Солдо"
   },
   "appearance.top-bar.position.right": {
-    "label": "Оң панель"
+    "label": "Оңдо"
   },
   "appearance.windows": {
     "label": "Терезелер"
   },
   "appearance.windows.gaps-on": {
-    "label": "Терезе аралыктарын күйгүзүү"
+    "label": "Аралыктарды күйгүзүү"
   },
   "appearance.windows.gaps-off": {
-    "label": "Терезе аралыктарын өчүрүү"
+    "label": "Аралыктарды өчүрүү"
   },
   "appearance.windows.corners": {
-    "label": "Терезе бурчтары"
+    "label": "Бурчтар",
+    "title": "Терезе бурчтары"
   },
   "appearance.windows.corners.theme": {
-    "label": "Темадагы бурчтар"
+    "label": "Тема"
   },
   "appearance.windows.corners.sharp": {
-    "label": "Тик бурчтар"
+    "label": "Тик"
   },
   "appearance.windows.corners.rounded": {
-    "label": "Тегерек бурчтар"
+    "label": "Тегерек"
   },
   "appearance.windows.transparency": {
-    "label": "Терезенин тунуктугу"
+    "label": "Тунуктук",
+    "title": "Терезенин тунуктугу"
   },
   "appearance.windows.transparency.opaque": {
-    "label": "Тунук эмес терезелер"
+    "label": "Тунук эмес"
   },
   "appearance.windows.transparency.transparent": {
-    "label": "Тунук терезелер"
+    "label": "Тунук"
   },
   "appearance.windows.transparency.glassy": {
-    "label": "Айнектей терезелер"
+    "label": "Айнектей"
   },
   "appearance.windows.one-window-ratio-on": {
     "label": "Жалгыз терезенин катышын күйгүзүү"
@@ -218,7 +317,7 @@
     "label": "Жалгыз терезенин катышын өчүрүү"
   },
   "appearance.voice-effect": {
-    "label": "Үн эффекти"
+    "label": "Omavoice эффекти"
   },
   "appearance.voice-effect.ribbons": {
     "label": "Гармониялык тасмалар"
@@ -253,35 +352,65 @@
   "appearance.branding.screensaver.default": {
     "label": "Демейкисин кайтаруу"
   },
+  "appearance.desktop-icons": {
+    "label": "Иш тактадагы белгилер"
+  },
+  "appearance.desktop-icons.left": {
+    "label": "Солдо"
+  },
+  "appearance.desktop-icons.right": {
+    "label": "Оңдо"
+  },
+  "appearance.desktop-icons.off": {
+    "label": "Жашыруу"
+  },
   "appearance.dock": {
     "label": "Док"
   },
   "appearance.dock.background": {
-    "label": "Доктун фону"
+    "label": "Фон",
+    "title": "Доктун фону"
   },
   "appearance.dock.background.auto": {
-    "label": "Автоматтык док"
+    "label": "Авто"
   },
   "appearance.dock.background.clear": {
-    "label": "Тунук док"
+    "label": "Тунук"
   },
   "appearance.dock.background.glassy": {
-    "label": "Айнектей док"
+    "label": "Айнектей"
   },
   "appearance.dock.position": {
-    "label": "Доктун жайгашуусу"
+    "label": "Жайгашуусу",
+    "title": "Доктун жайгашуусу"
   },
   "appearance.dock.position.top": {
-    "label": "Жогорку док"
+    "label": "Жогоруда"
   },
   "appearance.dock.position.bottom": {
-    "label": "Төмөнкү док"
+    "label": "Ылдыйда"
   },
   "appearance.dock.position.left": {
-    "label": "Сол док"
+    "label": "Солдо"
   },
   "appearance.dock.position.right": {
-    "label": "Оң док"
+    "label": "Оңдо"
+  },
+  "appearance.dock.visibility": {
+    "label": "Көрүнүшү",
+    "title": "Доктун көрүнүшү"
+  },
+  "appearance.dock.visibility.always": {
+    "label": "Көрсөтүү"
+  },
+  "appearance.dock.visibility.first-app": {
+    "label": "Тиркеме ачылганда жашыруу"
+  },
+  "appearance.dock.visibility.hidden": {
+    "label": "Жашыруу"
+  },
+  "appearance.dock.visibility.off": {
+    "label": "Өчүрүү"
   },
   "appearance.workspace-layout": {
     "label": "Иш мейкиндигинин жайгашуусу",
@@ -455,10 +584,10 @@
     "label": "Кабыл алуу"
   },
   "trigger.tests.network-speedtest": {
-    "label": "Тармактын ылдамдыгын текшерүү"
+    "label": "Тармак"
   },
   "trigger.tests.disk-speedtest": {
-    "label": "Дисктин ылдамдыгын текшерүү"
+    "label": "Диск"
   },
   "setup.keyboard": {
     "label": "Баскычтоп"
@@ -467,12 +596,36 @@
     "label": "Баскыч айкалыштары"
   },
   "setup.keyboard.inputs": {
-    "label": "Баскычтоп киргизүүлөрү"
+    "label": "Жайгашуулар"
   },
   "setup.keyboard.input-methods": {
     "label": "Киргизүү ыкмалары"
   },
-  "setup.input": {
+  "setup.keyboard.qconsole": {
+    "label": "Qconsole"
+  },
+  "setup.keyboard.qconsole.agent": {
+    "label": "Агент"
+  },
+  "setup.keyboard.qconsole.terminal": {
+    "label": "Терминал"
+  },
+  "setup.hardware": {
+    "label": "Жабдуулар"
+  },
+  "setup.hardware.bluetooth": {
+    "label": "Bluetooth"
+  },
+  "setup.hardware.audio": {
+    "label": "Үн"
+  },
+  "setup.hardware.display": {
+    "label": "Экран"
+  },
+  "setup.hardware.power": {
+    "label": "Кубат"
+  },
+  "setup.hardware.input": {
     "label": "Киргизүү"
   },
   "setup.region": {
@@ -500,6 +653,9 @@
   },
   "setup.network": {
     "label": "Тармак"
+  },
+  "setup.network.wifi": {
+    "label": "Wi-Fi"
   },
   "setup.network.dns": {
     "label": "DNS"
@@ -567,14 +723,20 @@
     "label": "Voxtype"
   },
   "setup.default.voice": {
-    "label": "Үн",
+    "label": "Omavoice",
     "title": "Демейки үн"
+  },
+  "setup.default.voice-brain": {
+    "label": "Omavoice мээси"
   },
   "setup.default.voice.woman": {
     "label": "Аял"
   },
   "setup.default.voice.man": {
     "label": "Эркек"
+  },
+  "setup.default.voice.install": {
+    "label": "Орнотуу"
   },
   "setup.default.terminal": {
     "label": "Терминал",
@@ -627,19 +789,19 @@
     "label": "Плагиндер"
   },
   "setup.plugin.enable": {
-    "label": "Плагинди күйгүзүү"
+    "label": "Күйгүзүү"
   },
   "setup.plugin.disable": {
-    "label": "Плагинди өчүрүү"
+    "label": "Өчүрүү"
   },
   "setup.plugin.add": {
-    "label": "Плагин кошуу"
+    "label": "Кошуу"
   },
   "setup.plugin.clone": {
-    "label": "Плагинди клондоо"
+    "label": "Клондоо"
   },
   "setup.plugin.remove": {
-    "label": "Плагинди алып салуу"
+    "label": "Алып салуу"
   },
   "setup.security": {
     "label": "Коопсуздук"
@@ -658,31 +820,31 @@
     "label": "SSH"
   },
   "setup.security.ssh.publish": {
-    "label": "SSH ачкычын GitHub'ка жарыялоо",
+    "label": "Ачкычты GitHub'ка жарыялоо",
     "description": "Бул компьютердин SSH ачкычын түзүп, аны GitHub'ка кошуу"
   },
   "setup.security.ssh.revoke": {
-    "label": "GitHub'тагы SSH ачкычын жокко чыгаруу",
+    "label": "GitHub'тагы ачкычты жокко чыгаруу",
     "description": "Бул же жоголгон компьютердин SSH ачкычын GitHub'тан өчүрүү"
   },
   "setup.security.ssh.sync": {
-    "label": "SSH ачкычтарын GitHub'тан шайкештирүү",
+    "label": "Ачкычтарды GitHub'тан шайкештирүү",
     "description": "GitHub'тагы SSH ачкычтарына бул жерге кирүүгө уруксат берип, ал жактан алынып салынгандарын өчүрүү"
   },
   "setup.security.ssh.sshd": {
-    "label": "SSH аркылуу кирүүгө уруксат берүү",
+    "label": "Кирүүгө уруксат берүү",
     "description": "Башка компьютерлерге уруксат берилген ачкыч менен SSH аркылуу бул компьютерге кирүүгө мүмкүндүк берүү"
   },
   "setup.security.ssh.stop-logins": {
-    "label": "SSH аркылуу кирүүнү токтотуу",
+    "label": "Кирүүнү токтотуу",
     "description": "SSH серверин өчүрүп, анын портун жабуу"
   },
   "setup.security.ssh.switch": {
-    "label": "SSH'ты TPM'ге которуу",
+    "label": "TPM'ге которуу",
     "description": "gcr'дин SSH агентин бул компьютердин ачкычын сактаган TPM агенти менен алмаштыруу"
   },
   "setup.security.ssh.gcr-off": {
-    "label": "gcr SSH агентин өчүрүү",
+    "label": "gcr агентин өчүрүү",
     "description": "SSH өзүңүз жөндөгөн агентти колдонушу үчүн gcr'дин SSH агентин токтотуу"
   },
   "setup.security.sudoless-docker": {
@@ -695,7 +857,8 @@
     "label": "Secure Boot"
   },
   "setup.security.tpm": {
-    "label": "TPM"
+    "label": "Дисктин кулпусу",
+    "description": "Дискти TPM коопсуздук чиби аркылуу ушул компьютерде гана ачыла тургандай кылуу"
   },
   "setup.git": {
     "label": "Git"
@@ -727,41 +890,29 @@
   "install.editor": {
     "label": "Редактор"
   },
-  "install.style": {
-    "label": "Көрүнүш"
-  },
-  "install.style.theme": {
-    "label": "Тема"
-  },
-  "install.style.background": {
-    "label": "Фон"
-  },
-  "install.style.icons": {
-    "label": "Белгилер"
-  },
-  "install.style.font": {
-    "label": "Арип"
-  },
-  "install.style.font.cascadia": {
+  "appearance.font.install.cascadia": {
     "label": "Cascadia Mono"
   },
-  "install.style.font.meslo": {
+  "appearance.font.install.meslo": {
     "label": "Meslo LG Mono"
   },
-  "install.style.font.fira": {
+  "appearance.font.install.fira": {
     "label": "Fira Code"
   },
-  "install.style.font.victor": {
+  "appearance.font.install.victor": {
     "label": "Victor Code"
   },
-  "install.style.font.bitstream": {
+  "appearance.font.install.bitstream": {
     "label": "Bitstream Vera Mono"
   },
-  "install.style.font.iosevka": {
+  "appearance.font.install.iosevka": {
     "label": "Iosevka"
   },
-  "install.style.font.maple": {
+  "appearance.font.install.maple": {
     "label": "Maple Mono CN"
+  },
+  "install.media": {
+    "label": "Медиа"
   },
   "install.gaming": {
     "label": "Оюндар"
@@ -841,6 +992,9 @@
   "install.service.bitwarden": {
     "label": "Bitwarden"
   },
+  "install.service.google": {
+    "label": "Google"
+  },
   "install.service.microsoft": {
     "label": "Microsoft"
   },
@@ -864,6 +1018,24 @@
   },
   "install.editor.emacs": {
     "label": "Emacs"
+  },
+  "install.media.audacity": {
+    "label": "Audacity"
+  },
+  "install.media.blender": {
+    "label": "Blender"
+  },
+  "install.media.kdenlive": {
+    "label": "Kdenlive"
+  },
+  "install.media.obs": {
+    "label": "OBS Studio"
+  },
+  "install.media.pinta": {
+    "label": "Pinta"
+  },
+  "install.media.rawmakase": {
+    "label": "RAWmakase"
   },
   "install.terminal.alacritty": {
     "label": "Alacritty"
@@ -993,18 +1165,16 @@
     "label": "Үндөн текст жазуу"
   },
   "remove.service": {
-    "label": "Кызматтар",
+    "label": "Кызмат",
     "title": "Алып салуу"
   },
   "remove.development": {
     "label": "Программалоо",
     "title": "Алып салуу"
   },
-  "remove.theme": {
-    "label": "Тема"
-  },
-  "remove.icons": {
-    "label": "Белгилер"
+  "remove.media": {
+    "label": "Медиа",
+    "title": "Алып салуу"
   },
   "remove.gaming": {
     "label": "Оюндар",
@@ -1069,6 +1239,9 @@
   "remove.service.tailscale": {
     "label": "Tailscale"
   },
+  "remove.service.google": {
+    "label": "Google"
+  },
   "remove.service.microsoft": {
     "label": "Microsoft"
   },
@@ -1100,7 +1273,7 @@
     "label": "Xbox Cloud Gaming"
   },
   "remove.gaming.xbox-controllers": {
-    "label": "Xbox контроллерлери (󰂯)"
+    "label": "Xbox контроллерлери"
   },
   "remove.gaming.moonlight": {
     "label": "Moonlight"
@@ -1115,7 +1288,25 @@
     "label": "Heroic Launcher"
   },
   "remove.gaming.vibes": {
-    "label": "Game Vibes оюну"
+    "label": "Game Vibes"
+  },
+  "remove.media.audacity": {
+    "label": "Audacity"
+  },
+  "remove.media.blender": {
+    "label": "Blender"
+  },
+  "remove.media.kdenlive": {
+    "label": "Kdenlive"
+  },
+  "remove.media.obs": {
+    "label": "OBS Studio"
+  },
+  "remove.media.pinta": {
+    "label": "Pinta"
+  },
+  "remove.media.rawmakase": {
+    "label": "RAWmakase"
   },
   "remove.development.rails": {
     "label": "Ruby on Rails"
@@ -1196,12 +1387,6 @@
     "label": "Жөндөөлөр",
     "title": "Демейкисине кайтаруу"
   },
-  "update.themes": {
-    "label": "Кошумча темалар"
-  },
-  "update.icons": {
-    "label": "Кошумча белгилер"
-  },
   "update.games": {
     "label": "Game Vibes оюндары"
   },
@@ -1210,8 +1395,7 @@
     "title": "Кайра иштетүү"
   },
   "update.hardware": {
-    "label": "Жабдуулар",
-    "title": "Кайра иштетүү"
+    "label": "Жабдуулар"
   },
   "update.firmware": {
     "label": "Микропрограмма"
@@ -1267,6 +1451,10 @@
   "update.hardware.trackpad": {
     "label": "Сенсордук такта"
   },
+  "update.hardware.ram-tuning": {
+    "label": "RAM жөндөө",
+    "description": "Орнотулган RAM көлөмүнө жараша zram, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
+  },
   "install.cli": {
     "label": "CLI"
   },
@@ -1277,28 +1465,31 @@
     "label": "CLI"
   },
   "install.ai.desktop.amp": {
-    "label": "Amp Desktop"
+    "label": "Amp"
   },
   "install.ai.desktop.antigravity": {
-    "label": "Antigravity Desktop"
+    "label": "Antigravity"
   },
   "install.ai.desktop.chatgpt": {
-    "label": "ChatGPT Desktop"
+    "label": "ChatGPT"
   },
   "install.ai.desktop.claude": {
-    "label": "Claude Desktop"
+    "label": "Claude"
   },
   "install.ai.desktop.grok-bot": {
     "label": "Grok Bot"
   },
   "install.ai.desktop.herdr": {
-    "label": "Herdr Desktop"
+    "label": "Herdr"
   },
   "install.ai.desktop.hermes": {
-    "label": "Hermes Desktop"
+    "label": "Hermes"
   },
   "install.ai.desktop.lm-studio": {
     "label": "LM Studio"
+  },
+  "install.ai.desktop.muse": {
+    "label": "Muse"
   },
   "install.ai.cli.ollama": {
     "label": "Ollama"
@@ -1340,7 +1531,7 @@
     "label": "Crush"
   },
   "install.ai.cli.cursor": {
-    "label": "Cursor CLI"
+    "label": "Cursor"
   },
   "install.ai.cli.deepseek": {
     "label": "DeepSeek Harness"
@@ -1379,7 +1570,7 @@
     "label": "OpenClaw"
   },
   "install.ai.desktop.opencode": {
-    "label": "OpenCode Desktop"
+    "label": "OpenCode"
   },
   "install.ai.desktop.perplexity": {
     "label": "Perplexity"
@@ -1400,25 +1591,28 @@
     "title": "Алып салуу"
   },
   "remove.ai.desktop.hermes": {
-    "label": "Hermes Desktop"
+    "label": "Hermes"
   },
   "remove.ai.desktop.amp": {
-    "label": "Amp Desktop"
+    "label": "Amp"
   },
   "remove.ai.desktop.antigravity": {
-    "label": "Antigravity Desktop"
+    "label": "Antigravity"
   },
   "remove.ai.desktop.chatgpt": {
-    "label": "ChatGPT Desktop"
+    "label": "ChatGPT"
   },
   "remove.ai.desktop.claude": {
-    "label": "Claude Desktop"
+    "label": "Claude"
   },
   "remove.ai.desktop.grok-bot": {
     "label": "Grok Bot"
   },
   "remove.ai.desktop.lm-studio": {
     "label": "LM Studio"
+  },
+  "remove.ai.desktop.muse": {
+    "label": "Muse"
   },
   "remove.ai.cli.ollama": {
     "label": "Ollama"
@@ -1460,7 +1654,7 @@
     "label": "Crush"
   },
   "remove.ai.cli.cursor": {
-    "label": "Cursor CLI"
+    "label": "Cursor"
   },
   "remove.ai.cli.deepseek": {
     "label": "DeepSeek Harness"
@@ -1499,7 +1693,7 @@
     "label": "OpenClaw"
   },
   "remove.ai.desktop.opencode": {
-    "label": "OpenCode Desktop"
+    "label": "OpenCode"
   },
   "remove.ai.desktop.perplexity": {
     "label": "Perplexity"
@@ -1507,31 +1701,11 @@
   "remove.ai.desktop.t3-code": {
     "label": "T3 Code"
   },
-  "appearance.dock.visibility.always": {
-    "label": "Докту көрсөтүү"
-  },
-  "appearance.dock.visibility.first-app": {
-    "label": "Тиркеме ачылганда докту жашыруу"
-  },
-  "appearance.dock.visibility.hidden": {
-    "label": "Докту жашыруу"
-  },
-  "appearance.dock.visibility": {
-    "label": "Доктун көрүнүшү"
-  },
   "install.browser.ladybird": {
     "label": "Ladybird"
   },
-  "install.gaming.tools": {
-    "description": "MangoHud, Gamescope, GameMode",
-    "label": "Оюн куралдары"
-  },
   "remove.browser.ladybird": {
     "label": "Ladybird"
-  },
-  "remove.gaming.tools": {
-    "description": "MangoHud, Gamescope, GameMode",
-    "label": "Оюн куралдары"
   },
   "setup.default.browser.ladybird": {
     "label": "Ladybird"
@@ -1544,9 +1718,6 @@
   },
   "system.snapshots.restore": {
     "label": "Бул көчүрмөнү калыбына келтирүү"
-  },
-  "appearance.dock.visibility.off": {
-    "label": "Докту өчүрүү"
   },
   "update.config.dock": {
     "label": "Док"
