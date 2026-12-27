@@ -61,12 +61,6 @@
   "system.shutdown": {
     "label": "Өчүрүү"
   },
-  "system.snapshots": {
-    "label": "Көз ирмемдик көчүрмөлөр"
-  },
-  "system.snapshots.restore": {
-    "label": "Бул көчүрмөнү калыбына келтирүү"
-  },
   "learn.keybindings": {
     "label": "Баскыч айкалыштары"
   },
@@ -107,8 +101,8 @@
     "label": "Орнотуу"
   },
   "appearance.background.loops": {
-    "label": "Кайталоо",
-    "title": "Фонду кайталоо"
+    "label": "Циклдер",
+    "title": "Фондун циклдери"
   },
   "appearance.background.loops.on": {
     "label": "Күйүк"
@@ -174,6 +168,19 @@
   },
   "appearance.screensaver.remove": {
     "label": "Алып салуу"
+  },
+  "appearance.sounds": {
+    "label": "Үндөр"
+  },
+  "appearance.sounds.startup": {
+    "label": "Күйгүзүлгөндө",
+    "title": "Күйгүзүлгөндөгү үн"
+  },
+  "appearance.sounds.startup.on": {
+    "label": "Күйүк"
+  },
+  "appearance.sounds.startup.off": {
+    "label": "Өчүк"
   },
   "appearance.top-bar": {
     "label": "Меню панели"
@@ -345,6 +352,18 @@
   "appearance.branding.screensaver.default": {
     "label": "Демейкисин кайтаруу"
   },
+  "appearance.desktop-icons": {
+    "label": "Иш тактадагы белгилер"
+  },
+  "appearance.desktop-icons.left": {
+    "label": "Солдо"
+  },
+  "appearance.desktop-icons.right": {
+    "label": "Оңдо"
+  },
+  "appearance.desktop-icons.off": {
+    "label": "Жашыруу"
+  },
   "appearance.dock": {
     "label": "Док"
   },
@@ -400,11 +419,11 @@
   "appearance.workspace-layout.dwindle": {
     "label": "Тизүү"
   },
-  "appearance.workspace-layout.floating": {
-    "label": "Эркин"
-  },
   "appearance.workspace-layout.scrolling": {
     "label": "Жылдыруу"
+  },
+  "appearance.workspace-layout.floating": {
+    "label": "Эркин"
   },
   "appearance.animations-on": {
     "label": "Анимацияларды күйгүзүү"
@@ -582,6 +601,15 @@
   "setup.keyboard.input-methods": {
     "label": "Киргизүү ыкмалары"
   },
+  "setup.keyboard.qconsole": {
+    "label": "Qconsole"
+  },
+  "setup.keyboard.qconsole.agent": {
+    "label": "Агент"
+  },
+  "setup.keyboard.qconsole.terminal": {
+    "label": "Терминал"
+  },
   "setup.hardware": {
     "label": "Жабдуулар"
   },
@@ -680,9 +708,6 @@
   },
   "setup.default.browser.zen": {
     "label": "Zen"
-  },
-  "setup.default.browser.ladybird": {
-    "label": "Ladybird"
   },
   "setup.default.dictation": {
     "label": "Үндөн текст жазуу",
@@ -828,15 +853,12 @@
   "setup.security.passwordless-sudo": {
     "label": "Сырсөзсүз sudo"
   },
-  "setup.security.passwordless-login": {
-    "label": "Сырсөзсүз кирүү"
-  },
   "setup.security.secure-boot": {
     "label": "Secure Boot"
   },
   "setup.security.tpm": {
-    "label": "Диск кулпусу",
-    "description": "TPM коопсуздук чиби аркылуу дискти ушул компьютерде гана ачылгандай кылуу"
+    "label": "Дисктин кулпусу",
+    "description": "Дискти TPM коопсуздук чиби аркылуу ушул компьютерде гана ачыла тургандай кылуу"
   },
   "setup.git": {
     "label": "Git"
@@ -858,15 +880,6 @@
   },
   "install.ai": {
     "label": "AI"
-  },
-  "install.cli": {
-    "label": "CLI"
-  },
-  "install.ai.desktop": {
-    "label": "Десктоп"
-  },
-  "install.ai.cli": {
-    "label": "CLI"
   },
   "install.service": {
     "label": "Кызмат"
@@ -945,9 +958,6 @@
   },
   "install.browser.zen": {
     "label": "Zen"
-  },
-  "install.browser.ladybird": {
-    "label": "Ladybird"
   },
   "install.service.1password": {
     "label": "1Password"
@@ -1038,120 +1048,6 @@
   },
   "install.terminal.kitty": {
     "label": "Kitty"
-  },
-  "install.ai.desktop.amp": {
-    "label": "Amp"
-  },
-  "install.ai.desktop.antigravity": {
-    "label": "Antigravity"
-  },
-  "install.ai.desktop.chatgpt": {
-    "label": "ChatGPT"
-  },
-  "install.ai.desktop.claude": {
-    "label": "Claude"
-  },
-  "install.ai.desktop.grok-bot": {
-    "label": "Grok Bot"
-  },
-  "install.ai.desktop.herdr": {
-    "label": "Herdr"
-  },
-  "install.ai.desktop.hermes": {
-    "label": "Hermes"
-  },
-  "install.ai.desktop.lm-studio": {
-    "label": "LM Studio"
-  },
-  "install.ai.desktop.muse": {
-    "label": "Muse"
-  },
-  "install.ai.cli.ollama": {
-    "label": "Ollama"
-  },
-  "install.cli.basecamp": {
-    "label": "Basecamp"
-  },
-  "install.cli.cloudflare": {
-    "label": "Cloudflare"
-  },
-  "install.cli.github": {
-    "label": "GitHub"
-  },
-  "install.cli.hey": {
-    "label": "HEY"
-  },
-  "install.cli.hunk": {
-    "label": "Hunk"
-  },
-  "install.ai.cli.claude": {
-    "label": "Claude Code"
-  },
-  "install.ai.cli.codex": {
-    "label": "Codex"
-  },
-  "install.ai.cli.opencode": {
-    "label": "OpenCode"
-  },
-  "install.ai.cli.amp": {
-    "label": "Amp"
-  },
-  "install.ai.cli.antigravity": {
-    "label": "Antigravity"
-  },
-  "install.ai.cli.copilot": {
-    "label": "GitHub Copilot"
-  },
-  "install.ai.cli.crush": {
-    "label": "Crush"
-  },
-  "install.ai.cli.cursor": {
-    "label": "Cursor"
-  },
-  "install.ai.cli.deepseek": {
-    "label": "DeepSeek Harness"
-  },
-  "install.ai.cli.devin": {
-    "label": "Devin"
-  },
-  "install.ai.cli.freebuff": {
-    "label": "Freebuff"
-  },
-  "install.ai.cli.grok": {
-    "label": "Grok Build"
-  },
-  "install.ai.cli.kilo": {
-    "label": "Kilo"
-  },
-  "install.ai.cli.kimi": {
-    "label": "Kimi Code"
-  },
-  "install.ai.cli.minimax": {
-    "label": "MiniMax Code"
-  },
-  "install.ai.cli.muse": {
-    "label": "Muse Code"
-  },
-  "install.ai.cli.oh-my-pi": {
-    "label": "Oh My Pi"
-  },
-  "install.ai.cli.ori": {
-    "label": "Ori"
-  },
-  "install.ai.cli.qwen": {
-    "label": "Qwen Code"
-  },
-  "install.ai.desktop.openclaw": {
-    "label": "OpenClaw"
-  },
-  "install.ai.desktop.opencode": {
-    "label": "OpenCode"
-  },
-  "install.ai.desktop.perplexity": {
-    "label": "Perplexity"
-  },
-  "install.ai.desktop.t3-code": {
-    "label": "T3 Code"
   },
   "install.gaming.steam": {
     "label": "Steam"
@@ -1265,18 +1161,6 @@
     "label": "AI",
     "title": "Алып салуу"
   },
-  "remove.cli": {
-    "label": "CLI",
-    "title": "Алып салуу"
-  },
-  "remove.ai.desktop": {
-    "label": "Десктоп",
-    "title": "Алып салуу"
-  },
-  "remove.ai.cli": {
-    "label": "CLI",
-    "title": "Алып салуу"
-  },
   "remove.dictation": {
     "label": "Үндөн текст жазуу"
   },
@@ -1325,9 +1209,6 @@
   "remove.security.sudoless-docker": {
     "label": "sudo талап кылбаган Docker"
   },
-  "remove.ai.desktop.hermes": {
-    "label": "Hermes"
-  },
   "remove.browser.chromium": {
     "label": "Chromium"
   },
@@ -1349,9 +1230,6 @@
   "remove.browser.zen": {
     "label": "Zen"
   },
-  "remove.browser.ladybird": {
-    "label": "Ladybird"
-  },
   "remove.service.1password": {
     "label": "1Password"
   },
@@ -1367,18 +1245,6 @@
   "remove.service.microsoft": {
     "label": "Microsoft"
   },
-  "remove.ai.desktop.amp": {
-    "label": "Amp"
-  },
-  "remove.ai.desktop.antigravity": {
-    "label": "Antigravity"
-  },
-  "remove.ai.desktop.chatgpt": {
-    "label": "ChatGPT"
-  },
-  "remove.ai.desktop.claude": {
-    "label": "Claude"
-  },
   "remove.dictation.hex": {
     "label": "Hex"
   },
@@ -1387,102 +1253,6 @@
   },
   "remove.dictation.voxtype": {
     "label": "Voxtype"
-  },
-  "remove.ai.desktop.grok-bot": {
-    "label": "Grok Bot"
-  },
-  "remove.ai.desktop.lm-studio": {
-    "label": "LM Studio"
-  },
-  "remove.ai.desktop.muse": {
-    "label": "Muse"
-  },
-  "remove.ai.cli.ollama": {
-    "label": "Ollama"
-  },
-  "remove.cli.basecamp": {
-    "label": "Basecamp"
-  },
-  "remove.cli.cloudflare": {
-    "label": "Cloudflare"
-  },
-  "remove.cli.github": {
-    "label": "GitHub"
-  },
-  "remove.cli.hey": {
-    "label": "HEY"
-  },
-  "remove.cli.hunk": {
-    "label": "Hunk"
-  },
-  "remove.ai.cli.claude": {
-    "label": "Claude Code"
-  },
-  "remove.ai.cli.codex": {
-    "label": "Codex"
-  },
-  "remove.ai.cli.opencode": {
-    "label": "OpenCode"
-  },
-  "remove.ai.cli.amp": {
-    "label": "Amp"
-  },
-  "remove.ai.cli.antigravity": {
-    "label": "Antigravity"
-  },
-  "remove.ai.cli.copilot": {
-    "label": "GitHub Copilot"
-  },
-  "remove.ai.cli.crush": {
-    "label": "Crush"
-  },
-  "remove.ai.cli.cursor": {
-    "label": "Cursor"
-  },
-  "remove.ai.cli.deepseek": {
-    "label": "DeepSeek Harness"
-  },
-  "remove.ai.cli.devin": {
-    "label": "Devin"
-  },
-  "remove.ai.cli.freebuff": {
-    "label": "Freebuff"
-  },
-  "remove.ai.cli.grok": {
-    "label": "Grok Build"
-  },
-  "remove.ai.cli.kilo": {
-    "label": "Kilo"
-  },
-  "remove.ai.cli.kimi": {
-    "label": "Kimi Code"
-  },
-  "remove.ai.cli.minimax": {
-    "label": "MiniMax Code"
-  },
-  "remove.ai.cli.muse": {
-    "label": "Muse Code"
-  },
-  "remove.ai.cli.oh-my-pi": {
-    "label": "Oh My Pi"
-  },
-  "remove.ai.cli.ori": {
-    "label": "Ori"
-  },
-  "remove.ai.cli.qwen": {
-    "label": "Qwen Code"
-  },
-  "remove.ai.desktop.openclaw": {
-    "label": "OpenClaw"
-  },
-  "remove.ai.desktop.opencode": {
-    "label": "OpenCode"
-  },
-  "remove.ai.desktop.perplexity": {
-    "label": "Perplexity"
-  },
-  "remove.ai.desktop.t3-code": {
-    "label": "T3 Code"
   },
   "remove.gaming.steam": {
     "label": "Steam"
@@ -1669,9 +1439,6 @@
   "update.config.shell": {
     "label": "Кабык"
   },
-  "update.config.dock": {
-    "label": "Док"
-  },
   "update.hardware.audio": {
     "label": "Үн"
   },
@@ -1686,6 +1453,273 @@
   },
   "update.hardware.ram-tuning": {
     "label": "RAM жөндөө",
-    "description": "Орнотулган RAM үчүн zram, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
+    "description": "Орнотулган RAM көлөмүнө жараша zram, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
+  },
+  "install.cli": {
+    "label": "CLI"
+  },
+  "install.ai.desktop": {
+    "label": "Десктоп"
+  },
+  "install.ai.cli": {
+    "label": "CLI"
+  },
+  "install.ai.desktop.amp": {
+    "label": "Amp"
+  },
+  "install.ai.desktop.antigravity": {
+    "label": "Antigravity"
+  },
+  "install.ai.desktop.chatgpt": {
+    "label": "ChatGPT"
+  },
+  "install.ai.desktop.claude": {
+    "label": "Claude"
+  },
+  "install.ai.desktop.grok-bot": {
+    "label": "Grok Bot"
+  },
+  "install.ai.desktop.herdr": {
+    "label": "Herdr"
+  },
+  "install.ai.desktop.hermes": {
+    "label": "Hermes"
+  },
+  "install.ai.desktop.lm-studio": {
+    "label": "LM Studio"
+  },
+  "install.ai.desktop.muse": {
+    "label": "Muse"
+  },
+  "install.ai.cli.ollama": {
+    "label": "Ollama"
+  },
+  "install.cli.basecamp": {
+    "label": "Basecamp"
+  },
+  "install.cli.cloudflare": {
+    "label": "Cloudflare"
+  },
+  "install.cli.github": {
+    "label": "GitHub"
+  },
+  "install.cli.hey": {
+    "label": "HEY"
+  },
+  "install.cli.hunk": {
+    "label": "Hunk"
+  },
+  "install.ai.cli.claude": {
+    "label": "Claude Code"
+  },
+  "install.ai.cli.codex": {
+    "label": "Codex"
+  },
+  "install.ai.cli.opencode": {
+    "label": "OpenCode"
+  },
+  "install.ai.cli.amp": {
+    "label": "Amp"
+  },
+  "install.ai.cli.antigravity": {
+    "label": "Antigravity"
+  },
+  "install.ai.cli.copilot": {
+    "label": "GitHub Copilot"
+  },
+  "install.ai.cli.crush": {
+    "label": "Crush"
+  },
+  "install.ai.cli.cursor": {
+    "label": "Cursor"
+  },
+  "install.ai.cli.deepseek": {
+    "label": "DeepSeek Harness"
+  },
+  "install.ai.cli.devin": {
+    "label": "Devin"
+  },
+  "install.ai.cli.freebuff": {
+    "label": "Freebuff"
+  },
+  "install.ai.cli.grok": {
+    "label": "Grok Build"
+  },
+  "install.ai.cli.kilo": {
+    "label": "Kilo"
+  },
+  "install.ai.cli.kimi": {
+    "label": "Kimi Code"
+  },
+  "install.ai.cli.minimax": {
+    "label": "MiniMax Code"
+  },
+  "install.ai.cli.muse": {
+    "label": "Muse Code"
+  },
+  "install.ai.cli.oh-my-pi": {
+    "label": "Oh My Pi"
+  },
+  "install.ai.cli.ori": {
+    "label": "Ori"
+  },
+  "install.ai.cli.qwen": {
+    "label": "Qwen Code"
+  },
+  "install.ai.desktop.openclaw": {
+    "label": "OpenClaw"
+  },
+  "install.ai.desktop.opencode": {
+    "label": "OpenCode"
+  },
+  "install.ai.desktop.perplexity": {
+    "label": "Perplexity"
+  },
+  "install.ai.desktop.t3-code": {
+    "label": "T3 Code"
+  },
+  "remove.cli": {
+    "label": "CLI",
+    "title": "Алып салуу"
+  },
+  "remove.ai.desktop": {
+    "label": "Десктоп",
+    "title": "Алып салуу"
+  },
+  "remove.ai.cli": {
+    "label": "CLI",
+    "title": "Алып салуу"
+  },
+  "remove.ai.desktop.hermes": {
+    "label": "Hermes"
+  },
+  "remove.ai.desktop.amp": {
+    "label": "Amp"
+  },
+  "remove.ai.desktop.antigravity": {
+    "label": "Antigravity"
+  },
+  "remove.ai.desktop.chatgpt": {
+    "label": "ChatGPT"
+  },
+  "remove.ai.desktop.claude": {
+    "label": "Claude"
+  },
+  "remove.ai.desktop.grok-bot": {
+    "label": "Grok Bot"
+  },
+  "remove.ai.desktop.lm-studio": {
+    "label": "LM Studio"
+  },
+  "remove.ai.desktop.muse": {
+    "label": "Muse"
+  },
+  "remove.ai.cli.ollama": {
+    "label": "Ollama"
+  },
+  "remove.cli.basecamp": {
+    "label": "Basecamp"
+  },
+  "remove.cli.cloudflare": {
+    "label": "Cloudflare"
+  },
+  "remove.cli.github": {
+    "label": "GitHub"
+  },
+  "remove.cli.hey": {
+    "label": "HEY"
+  },
+  "remove.cli.hunk": {
+    "label": "Hunk"
+  },
+  "remove.ai.cli.claude": {
+    "label": "Claude Code"
+  },
+  "remove.ai.cli.codex": {
+    "label": "Codex"
+  },
+  "remove.ai.cli.opencode": {
+    "label": "OpenCode"
+  },
+  "remove.ai.cli.amp": {
+    "label": "Amp"
+  },
+  "remove.ai.cli.antigravity": {
+    "label": "Antigravity"
+  },
+  "remove.ai.cli.copilot": {
+    "label": "GitHub Copilot"
+  },
+  "remove.ai.cli.crush": {
+    "label": "Crush"
+  },
+  "remove.ai.cli.cursor": {
+    "label": "Cursor"
+  },
+  "remove.ai.cli.deepseek": {
+    "label": "DeepSeek Harness"
+  },
+  "remove.ai.cli.devin": {
+    "label": "Devin"
+  },
+  "remove.ai.cli.freebuff": {
+    "label": "Freebuff"
+  },
+  "remove.ai.cli.grok": {
+    "label": "Grok Build"
+  },
+  "remove.ai.cli.kilo": {
+    "label": "Kilo"
+  },
+  "remove.ai.cli.kimi": {
+    "label": "Kimi Code"
+  },
+  "remove.ai.cli.minimax": {
+    "label": "MiniMax Code"
+  },
+  "remove.ai.cli.muse": {
+    "label": "Muse Code"
+  },
+  "remove.ai.cli.oh-my-pi": {
+    "label": "Oh My Pi"
+  },
+  "remove.ai.cli.ori": {
+    "label": "Ori"
+  },
+  "remove.ai.cli.qwen": {
+    "label": "Qwen Code"
+  },
+  "remove.ai.desktop.openclaw": {
+    "label": "OpenClaw"
+  },
+  "remove.ai.desktop.opencode": {
+    "label": "OpenCode"
+  },
+  "remove.ai.desktop.perplexity": {
+    "label": "Perplexity"
+  },
+  "remove.ai.desktop.t3-code": {
+    "label": "T3 Code"
+  },
+  "install.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "remove.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "setup.default.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "setup.security.passwordless-login": {
+    "label": "Сырсөзсүз кирүү"
+  },
+  "system.snapshots": {
+    "label": "Көз ирмемдик көчүрмөлөр"
+  },
+  "system.snapshots.restore": {
+    "label": "Бул көчүрмөнү калыбына келтирүү"
+  },
+  "update.config.dock": {
+    "label": "Док"
   }
 }
