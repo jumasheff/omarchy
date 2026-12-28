@@ -101,8 +101,8 @@
     "label": "Орнотуу"
   },
   "appearance.background.loops": {
-    "label": "Циклдер",
-    "title": "Фондун циклдери"
+    "label": "Цикл",
+    "title": "Фондун цикли"
   },
   "appearance.background.loops.on": {
     "label": "Күйүк"
@@ -173,8 +173,8 @@
     "label": "Үндөр"
   },
   "appearance.sounds.startup": {
-    "label": "Күйгүзүлгөндө",
-    "title": "Күйгүзүлгөндөгү үн"
+    "label": "Башталыш",
+    "title": "Башталыш үнү"
   },
   "appearance.sounds.startup.on": {
     "label": "Күйүк"
@@ -193,7 +193,7 @@
   },
   "appearance.top-bar.position": {
     "label": "Жайгашуусу",
-    "title": "Панелдин жайгашуусу"
+    "title": "Панелди жайгаштыруу"
   },
   "appearance.top-bar.background": {
     "label": "Фон",
@@ -395,22 +395,6 @@
   },
   "appearance.dock.position.right": {
     "label": "Оңдо"
-  },
-  "appearance.dock.visibility": {
-    "label": "Көрүнүшү",
-    "title": "Доктун көрүнүшү"
-  },
-  "appearance.dock.visibility.always": {
-    "label": "Көрсөтүү"
-  },
-  "appearance.dock.visibility.first-app": {
-    "label": "Тиркеме ачылганда жашыруу"
-  },
-  "appearance.dock.visibility.hidden": {
-    "label": "Жашыруу"
-  },
-  "appearance.dock.visibility.off": {
-    "label": "Өчүрүү"
   },
   "appearance.workspace-layout": {
     "label": "Иш мейкиндигинин жайгашуусу",
@@ -713,6 +697,9 @@
     "label": "Үндөн текст жазуу",
     "title": "Демейки үндөн текст жазуу"
   },
+  "setup.default.dictation.dictate": {
+    "label": "Omarchy"
+  },
   "setup.default.dictation.hex": {
     "label": "Hex"
   },
@@ -858,7 +845,7 @@
   },
   "setup.security.tpm": {
     "label": "Дисктин кулпусу",
-    "description": "Дискти TPM коопсуздук чиби аркылуу ушул компьютерде гана ачыла тургандай кылуу"
+    "description": "TPM коопсуздук чибинин жардамы менен диск ушул компьютерде гана ачылгыдай кылуу"
   },
   "setup.git": {
     "label": "Git"
@@ -1245,6 +1232,9 @@
   "remove.service.microsoft": {
     "label": "Microsoft"
   },
+  "remove.dictation.dictate": {
+    "label": "Omarchy"
+  },
   "remove.dictation.hex": {
     "label": "Hex"
   },
@@ -1453,7 +1443,7 @@
   },
   "update.hardware.ram-tuning": {
     "label": "RAM жөндөө",
-    "description": "Орнотулган RAM көлөмүнө жараша zram, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
+    "description": "Орнотулган RAM үчүн zram, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
   },
   "install.cli": {
     "label": "CLI"
@@ -1701,6 +1691,19 @@
   "remove.ai.desktop.t3-code": {
     "label": "T3 Code"
   },
+  "appearance.dock.visibility.always": {
+    "label": "Көрсөтүү"
+  },
+  "appearance.dock.visibility.first-app": {
+    "label": "Тиркеме ачылганда жашыруу"
+  },
+  "appearance.dock.visibility.hidden": {
+    "label": "Жашыруу"
+  },
+  "appearance.dock.visibility": {
+    "label": "Көрүнүшү",
+    "title": "Доктун көрүнүшү"
+  },
   "install.browser.ladybird": {
     "label": "Ladybird"
   },
@@ -1718,6 +1721,9 @@
   },
   "system.snapshots.restore": {
     "label": "Бул көчүрмөнү калыбына келтирүү"
+  },
+  "appearance.dock.visibility.off": {
+    "label": "Өчүрүү"
   },
   "update.config.dock": {
     "label": "Док"
