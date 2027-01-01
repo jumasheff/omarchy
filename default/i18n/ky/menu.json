@@ -68,7 +68,7 @@
     "label": "Бул көчүрмөнү калыбына келтирүү"
   },
   "learn.tour": {
-    "label": "Omi менен таанышуу"
+    "label": "Omi менен саякат"
   },
   "learn.keybindings": {
     "label": "Баскыч айкалыштары"
@@ -114,33 +114,29 @@
   },
   "appearance.background.loops": {
     "label": "Циклдер",
-    "title": "Фондун циклдери"
+    "title": "Фондук циклдер"
   },
   "appearance.background.loops.on": {
-    "label": "Күйгүзүү"
+    "label": "Күйүк"
   },
   "appearance.background.loops.off": {
-    "label": "Өчүрүү"
+    "label": "Өчүк"
   },
   "appearance.background.loops.auto": {
     "label": "Автоматтык"
   },
   "appearance.background.intros": {
-    "label": "Баштапкы таасирлер",
-    "title": "Фондун баштапкы таасирлери"
+    "label": "Киришүүлөр",
+    "title": "Фондук киришүүлөр"
   },
   "appearance.background.intros.on": {
-    "label": "Күйгүзүү"
+    "label": "Күйүк"
   },
   "appearance.background.intros.off": {
-    "label": "Өчүрүү"
+    "label": "Өчүк"
   },
   "appearance.font": {
     "label": "Арип"
-  },
-  "appearance.font.install": {
-    "label": "Орнотуу",
-    "title": "Арип орнотуу"
   },
   "appearance.cursors": {
     "label": "Курсорлор"
@@ -185,14 +181,14 @@
     "label": "Үндөр"
   },
   "appearance.sounds.startup": {
-    "label": "Ишке киргизүү",
-    "title": "Ишке киргизүү үнү"
+    "label": "Ишке киргенде",
+    "title": "Ишке киргендеги үн"
   },
   "appearance.sounds.startup.on": {
-    "label": "Күйгүзүү"
+    "label": "Күйүк"
   },
   "appearance.sounds.startup.off": {
-    "label": "Өчүрүү"
+    "label": "Өчүк"
   },
   "appearance.top-bar": {
     "label": "Меню панели"
@@ -201,11 +197,11 @@
     "label": "Жашыруу"
   },
   "appearance.top-bar.show": {
-    "label": "Көрсөтүү"
+    "label": "Панелди көрсөтүү"
   },
   "appearance.top-bar.position": {
     "label": "Жайгашуусу",
-    "title": "Панелди жайгаштыруу"
+    "title": "Панелдин жайгашуусу"
   },
   "appearance.top-bar.background": {
     "label": "Фон",
@@ -301,7 +297,7 @@
     "title": "Терезе бурчтары"
   },
   "appearance.windows.corners.theme": {
-    "label": "Тема"
+    "label": "Темадагы"
   },
   "appearance.windows.corners.sharp": {
     "label": "Тик"
@@ -331,6 +327,12 @@
   "appearance.voice-effect": {
     "label": "Omi"
   },
+  "appearance.voice-effect.omi": {
+    "label": "Omi"
+  },
+  "appearance.voice-effect.clippy": {
+    "label": "Clippy"
+  },
   "appearance.voice-effect.orb": {
     "label": "Шар"
   },
@@ -347,7 +349,7 @@
     "label": "Тутулуу шакеги"
   },
   "appearance.voice-effect.auto": {
-    "label": "Тема"
+    "label": "Темадагы"
   },
   "appearance.branding": {
     "label": "Өзгөчө белгилер"
@@ -377,7 +379,7 @@
     "label": "Демейкисин кайтаруу"
   },
   "appearance.desktop-icons": {
-    "label": "Иш тактасынын белгилери"
+    "label": "Иш тактасындагы белгилер"
   },
   "appearance.desktop-icons.left": {
     "label": "Сол"
@@ -483,10 +485,10 @@
     "label": "Экран сактагычты өчүрүү"
   },
   "trigger.toggle.visible-hotkeys-on": {
-    "label": "Көрүнгөн ыкчам баскычтарды күйгүзүү"
+    "label": "Баскыч айкалыштарын көрсөтүү"
   },
   "trigger.toggle.visible-hotkeys-off": {
-    "label": "Көрүнгөн ыкчам баскычтарды өчүрүү"
+    "label": "Баскыч айкалыштарын жашыруу"
   },
   "trigger.toggle.crash-capture-on": {
     "label": "Кыйроону каттоону күйгүзүү"
@@ -749,23 +751,17 @@
     "label": "Сөздөр"
   },
   "setup.dictation.engine": {
-    "label": "Кыймылдаткыч",
-    "title": "Үндөн текст жазуу кыймылдаткычы"
+    "label": "Курал",
+    "title": "Үндөн текст жазуу куралы"
   },
   "setup.dictation.live": {
-    "label": "Тикелей"
+    "label": "Ошол замат"
   },
   "setup.dictation.engine.dictate": {
     "label": "Omarchy"
   },
-  "setup.dictation.engine.hex": {
-    "label": "Hex"
-  },
   "setup.dictation.engine.superwhisper": {
     "label": "Superwhisper"
-  },
-  "setup.dictation.engine.voxtype": {
-    "label": "Voxtype"
   },
   "setup.default.voice": {
     "label": "Omi",
@@ -845,6 +841,12 @@
   "setup.plugin.remove": {
     "label": "Алып салуу"
   },
+  "setup.users": {
+    "label": "Колдонуучулар"
+  },
+  "setup.users.add": {
+    "label": "Кошуу"
+  },
   "setup.security": {
     "label": "Коопсуздук"
   },
@@ -903,7 +905,7 @@
   },
   "setup.security.tpm": {
     "label": "Дискти кулпулоо",
-    "description": "Дискти бул компьютердин TPM коопсуздук чиби аркылуу ушул компьютерде гана ачыла тургандай кылуу"
+    "description": "TPM коопсуздук чиби аркылуу дискти ушул компьютерде гана ачылгыдай кылуу"
   },
   "setup.git": {
     "label": "Git"
@@ -946,27 +948,6 @@
   },
   "install.editor": {
     "label": "Редактор"
-  },
-  "appearance.font.install.cascadia": {
-    "label": "Cascadia Mono"
-  },
-  "appearance.font.install.meslo": {
-    "label": "Meslo LG Mono"
-  },
-  "appearance.font.install.fira": {
-    "label": "Fira Code"
-  },
-  "appearance.font.install.victor": {
-    "label": "Victor Code"
-  },
-  "appearance.font.install.bitstream": {
-    "label": "Bitstream Vera Mono"
-  },
-  "appearance.font.install.iosevka": {
-    "label": "Iosevka"
-  },
-  "appearance.font.install.maple": {
-    "label": "Maple Mono CN"
   },
   "install.media": {
     "label": "Медиа"
@@ -1465,14 +1446,8 @@
   "remove.dictation.dictate": {
     "label": "Omarchy"
   },
-  "remove.dictation.hex": {
-    "label": "Hex"
-  },
   "remove.dictation.superwhisper": {
     "label": "Superwhisper"
-  },
-  "remove.dictation.voxtype": {
-    "label": "Voxtype"
   },
   "remove.ai.desktop.grok-bot": {
     "label": "Grok Bot"
@@ -1780,7 +1755,7 @@
     "label": "Сенсордук такта"
   },
   "update.hardware.ram-tuning": {
-    "label": "RAM жөндөө",
-    "description": "Орнотулган RAM үчүн zram'ды, эс тутумду бошотууну жана GPU эс тутумун кайра жөндөө"
+    "label": "RAM'ды жөндөө",
+    "description": "Орнотулган RAM үчүн zram'ды, эсти бошотууну жана GPU эсин кайра жөндөө"
   }
 }
